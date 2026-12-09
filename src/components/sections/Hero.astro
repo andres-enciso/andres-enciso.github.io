@@ -96,15 +96,6 @@ const printInfo = [t.email, t.phone, linkedUrl].filter(Boolean).join(" • ");
 				}
 			</footer>
 		</div>
-		<figure class="print:hidden w-fit relative">
-			<img class="shadow-lg shadow-skin-hues" src={t.image} alt={t.name} />
-			<div class="pointer-events-none absolute -inset-2">
-				<div class="absolute -inset-y-8 right-0 w-px bg-skin-hue/50 [mask-image:linear-gradient(to_top,transparent,white_4rem,white_calc(100%-4rem),transparent)]"></div>
-				<div class="absolute -inset-y-8 left-0 w-px bg-skin-hue/50 [mask-image:linear-gradient(to_top,transparent,white_4rem,white_calc(100%-4rem),transparent)]"></div>
-				<div class="absolute -inset-x-8 bottom-0 h-px bg-skin-hue/50 [mask-image:linear-gradient(to_left,transparent,white_4rem,white_calc(100%-4rem),transparent)]"></div>
-				<div class="absolute -inset-x-8 top-0 h-px bg-skin-hue/50 [mask-image:linear-gradient(to_left,transparent,white_4rem,white_calc(100%-4rem),transparent)]"></div>
-			</div>
-		</figure>
 	</div>
 </Section>
 
@@ -148,13 +139,6 @@ const printInfo = [t.email, t.phone, linkedUrl].filter(Boolean).join(" • ");
 			font-size: 1.125rem;
 			line-height: 1.75rem;
 		}
-	}
-
-	img {
-		aspect-ratio: 1 / 1;
-		width: 8rem;
-		border-radius: 1rem;
-		background-size: cover;
 	}
 
 	span {
